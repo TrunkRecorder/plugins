@@ -129,26 +129,26 @@
       "repository": "https://github.com/connorjfarrell/trunk-plugin-mcp",
       "license": "MIT",
       "tier": "community",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "api": 1,
-      "tag": "v0.2.0",
-      "commit": "a55a5183e84fdea6b050a0bc0b27f485f85944e2",
+      "tag": "v0.2.1",
+      "commit": "8b8f32aea427a12f4dac4a5ffcbcd6d02a5500d0",
       "assets": {
         "x86_64-unknown-linux-gnu": {
-          "url": "https://github.com/connorjfarrell/trunk-plugin-mcp/releases/download/v0.2.0/mcp-0.2.0-x86_64-unknown-linux-gnu.tar.gz",
-          "sha256": "646b8875105515d7e69082ef875f90b1ce14d3d06514cb29b49496e1b5392ffc"
+          "url": "https://github.com/connorjfarrell/trunk-plugin-mcp/releases/download/v0.2.1/mcp-0.2.1-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "c3982b51cd07a0fc86d27f60b10689c40c99c415bef159bd78f818a83416bf68"
         },
         "aarch64-unknown-linux-gnu": {
-          "url": "https://github.com/connorjfarrell/trunk-plugin-mcp/releases/download/v0.2.0/mcp-0.2.0-aarch64-unknown-linux-gnu.tar.gz",
-          "sha256": "e12274009a1d1ad25619ad50a9dcc744247722821aec9b40628aa7fc85eab784"
+          "url": "https://github.com/connorjfarrell/trunk-plugin-mcp/releases/download/v0.2.1/mcp-0.2.1-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "eb38ce74d072bc6c7c501fe13eef086d7966bbc3fde4e7405e98bed6af7674e1"
         },
         "universal-apple-darwin": {
-          "url": "https://github.com/connorjfarrell/trunk-plugin-mcp/releases/download/v0.2.0/mcp-0.2.0-universal-apple-darwin.tar.gz",
-          "sha256": "e76f52c41a5324bfbb318cda7a04e1ba2489a1c2fe72a2a92b76073f4acae515"
+          "url": "https://github.com/connorjfarrell/trunk-plugin-mcp/releases/download/v0.2.1/mcp-0.2.1-universal-apple-darwin.tar.gz",
+          "sha256": "0e4eb88f786d9aaf6cc1b19458b1246586c1bb2152bc28af94a378de8caa8a8e"
         },
         "x86_64-pc-windows-msvc": {
-          "url": "https://github.com/connorjfarrell/trunk-plugin-mcp/releases/download/v0.2.0/mcp-0.2.0-x86_64-pc-windows-msvc.zip",
-          "sha256": "f06fc8621e4bb08fb9dea7d50f838e3f846172a5bf13574d45d631fc658f2ec0"
+          "url": "https://github.com/connorjfarrell/trunk-plugin-mcp/releases/download/v0.2.1/mcp-0.2.1-x86_64-pc-windows-msvc.zip",
+          "sha256": "4c336c0a141c8d6d239a7561ea7618d26653a18822dbd2e7c083f3bcc6d78c81"
         }
       }
     },
