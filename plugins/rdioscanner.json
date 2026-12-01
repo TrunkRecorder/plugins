@@ -6,26 +6,26 @@
   "homepage": "https://github.com/chuot/rdio-scanner",
   "license": "GPL-3.0-or-later",
   "tier": "official",
-  "version": "0.1.11",
+  "version": "0.1.13",
   "api": 1,
-  "tag": "v0.1.11",
-  "commit": "c8c41efc2586f8006d8960d3d738b0e925a828ff",
+  "tag": "v0.1.13",
+  "commit": "0ba2ccb6c07426a5982ca759a397ee6b7ed9573a",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-rdioscanner/releases/download/v0.1.11/rdioscanner-0.1.11-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "8db03111cce0d32c5a6d440ae4b185bb81879f04f9d9006caf0aaec94e733c0f"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-rdioscanner/releases/download/v0.1.13/rdioscanner-0.1.13-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "8181eb5593c944d947c5fa99affdd6d236f88f32e48b06995f40cbb4132f859b"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-rdioscanner/releases/download/v0.1.11/rdioscanner-0.1.11-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "828f128c258dc055cd008e1325bde2337a00efef178f916b8c645eeeb4a416f0"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-rdioscanner/releases/download/v0.1.13/rdioscanner-0.1.13-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "427906fc9eaac2a56b8e08a78c6c133901086ed1705bddbf05fc97750b467b5b"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-rdioscanner/releases/download/v0.1.11/rdioscanner-0.1.11-universal-apple-darwin.tar.gz",
-      "sha256": "2e6c4bf56cef82dd45bf60564a4b7f865b22e5670a553e5fd32312fe93ddf605"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-rdioscanner/releases/download/v0.1.13/rdioscanner-0.1.13-universal-apple-darwin.tar.gz",
+      "sha256": "5e35a1224d8a5024e460de25fa387a6f0370c81ed0a224094fb5515cdc434ea5"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-rdioscanner/releases/download/v0.1.11/rdioscanner-0.1.11-x86_64-pc-windows-msvc.zip",
-      "sha256": "d1278d364e21352a1b555daea8c28d9d81dcb26099eba5e3be7baa1579da2452"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-rdioscanner/releases/download/v0.1.13/rdioscanner-0.1.13-x86_64-pc-windows-msvc.zip",
+      "sha256": "18a415bfdd8eee042627c514ee27d9c250d90254a94c126744f0e9bdee816a1c"
     }
   }
 }
