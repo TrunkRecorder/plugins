@@ -5,26 +5,26 @@
   "repository": "https://github.com/TrunkRecorder/trunk-plugin-mqtt",
   "license": "GPL-3.0-or-later",
   "tier": "official",
-  "version": "0.1.9",
+  "version": "0.2.1",
   "api": 1,
-  "tag": "v0.1.9",
-  "commit": "ba48d8f9cd3c194a143efd5fd258e11b454d1894",
+  "tag": "v0.2.1",
+  "commit": "215f09c4af8267d23416a0c720c976261e272cd4",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-mqtt/releases/download/v0.1.9/mqtt-0.1.9-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "53c75ca060097d75b76157cd82743586713447918ba74c8876b0677f6f0067fe"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-mqtt/releases/download/v0.2.1/mqtt-0.2.1-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "ecc578f66af6cfb9267dbbebea9d1ea6db7ab084f062840fac556fe2f112bd4a"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-mqtt/releases/download/v0.1.9/mqtt-0.1.9-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "4f382818663a1a26fc8f3cd627cd285cda4771e030047fd60d6d6b61ede5bf3b"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-mqtt/releases/download/v0.2.1/mqtt-0.2.1-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "2b11c3405911a9dd1ff03510ec4542934d72dcd393618a72581931c750465a47"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-mqtt/releases/download/v0.1.9/mqtt-0.1.9-universal-apple-darwin.tar.gz",
-      "sha256": "eba908ee105c3b0520fb19940d9b4302f0cf1c84b79b20ed78ac48b354528263"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-mqtt/releases/download/v0.2.1/mqtt-0.2.1-universal-apple-darwin.tar.gz",
+      "sha256": "d98144bd7fe0357df8873b659a17192a3d60110bec86c22089f355dc5f2859b5"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-mqtt/releases/download/v0.1.9/mqtt-0.1.9-x86_64-pc-windows-msvc.zip",
-      "sha256": "8b4a3f7d856552a7e53ede049324c6b695e158e7d9f00bea7afc7431b17510b6"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-mqtt/releases/download/v0.2.1/mqtt-0.2.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "09359a44d79a927180771864fef7db6805bc546a7189c7d37ce45c778dbde870"
     }
   }
 }

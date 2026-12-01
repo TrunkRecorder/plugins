@@ -5,26 +5,26 @@
   "repository": "https://github.com/TrunkRecorder/trunk-plugin-notify",
   "license": "GPL-3.0-or-later",
   "tier": "official",
-  "version": "0.2.2",
+  "version": "0.2.4",
   "api": 1,
-  "tag": "v0.2.2",
-  "commit": "8aef3a77e442f130f0788de9a80f62256f5cfb9b",
+  "tag": "v0.2.4",
+  "commit": "5b0208536947882668f10f302c5c78fd47403115",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-notify/releases/download/v0.2.2/notify-0.2.2-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "bfe14a0ed055a853744493a653fb24d2ed0a83ce6fd46089a34419314910c240"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-notify/releases/download/v0.2.4/notify-0.2.4-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "0b77acbdd76feb45eca9eccf7132d1c1969d482a37f1ab449f0423956cc123a4"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-notify/releases/download/v0.2.2/notify-0.2.2-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "8f0c1c79d42977463147325cb687bf1e32ccc29c2ad63427f84a4f79ce88fb90"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-notify/releases/download/v0.2.4/notify-0.2.4-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "2ecbb4a34cfa453d6cd90ef82e780c35a105e4b190305e74a9ad87cb36ad8820"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-notify/releases/download/v0.2.2/notify-0.2.2-universal-apple-darwin.tar.gz",
-      "sha256": "28ae052b9504b35c8309819062e8148c4049e171e46040e582d655edf34e5539"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-notify/releases/download/v0.2.4/notify-0.2.4-universal-apple-darwin.tar.gz",
+      "sha256": "992764b6b02a7aaa16199f077d3fa815a3104c8335ee03b3d6558eb35960c506"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-notify/releases/download/v0.2.2/notify-0.2.2-x86_64-pc-windows-msvc.zip",
-      "sha256": "b946f01a80e314c5324d61a1a597c082082968d50efcc0cc96ece4f6b78fc24f"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-notify/releases/download/v0.2.4/notify-0.2.4-x86_64-pc-windows-msvc.zip",
+      "sha256": "52bf6691eb87730de29b738afce08f2a0fc7e25e4e02fea3cc9bc97f8f648f9c"
     }
   }
 }
