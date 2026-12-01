@@ -5,26 +5,26 @@
   "repository": "https://github.com/TrunkRecorder/trunk-plugin-upload-script",
   "license": "GPL-3.0-or-later",
   "tier": "official",
-  "version": "0.1.4",
+  "version": "0.1.7",
   "api": 1,
-  "tag": "v0.1.4",
-  "commit": "3bb111bbd56c8fc881e1306de34aec81b5f9426d",
+  "tag": "v0.1.7",
+  "commit": "ed3c6f61581a75b2585b586594198b6bcb341e64",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-upload-script/releases/download/v0.1.4/upload-script-0.1.4-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "568b01afe6e3653d8ae4516491621accc35a3b1be56c4b8ed4f7e9d65eb91858"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-upload-script/releases/download/v0.1.7/upload-script-0.1.7-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "592b72181fdcdb8c56d0df666a63d2d9ad514bca707cc43042f389216b880cab"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-upload-script/releases/download/v0.1.4/upload-script-0.1.4-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "86b8a0cff9872b1aaa31c3494b05eb8d2311dc7ba7fd79a301a452373f612a47"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-upload-script/releases/download/v0.1.7/upload-script-0.1.7-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "d0b26447f091a6a17f91df166fac3921b10e99466e088ea2ca3388641fa8c4ab"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-upload-script/releases/download/v0.1.4/upload-script-0.1.4-universal-apple-darwin.tar.gz",
-      "sha256": "dec3ece03f105798db3b0887d3d8ecc54e236298b5234a5e5a8a848fccba4e5a"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-upload-script/releases/download/v0.1.7/upload-script-0.1.7-universal-apple-darwin.tar.gz",
+      "sha256": "2a690d9125e32300938667dbe21ae186bb0f4214d833373cfd0f6a1bb05ee015"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-upload-script/releases/download/v0.1.4/upload-script-0.1.4-x86_64-pc-windows-msvc.zip",
-      "sha256": "8c2b90297fb1e2718dbd92847bc263a6bc73c99204a3fca440b1585e25ee66df"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-upload-script/releases/download/v0.1.7/upload-script-0.1.7-x86_64-pc-windows-msvc.zip",
+      "sha256": "385f1ccc22b36818b85566c3c35ef75c7bff644f455512d2bf9a2dccbcca58c4"
     }
   }
 }

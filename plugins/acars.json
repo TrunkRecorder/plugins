@@ -1,0 +1,30 @@
+{
+  "id": "acars",
+  "name": "ACARS",
+  "description": "Decodes ACARS messages from airband data channels.",
+  "repository": "https://github.com/TrunkRecorder/trunk-plugin-acars",
+  "license": "GPL-2.0-or-later",
+  "tier": "official",
+  "version": "0.1.2",
+  "api": 1,
+  "tag": "v0.1.2",
+  "commit": "8b97b077fc59fe3b3fb876dce7a01950a597e378",
+  "assets": {
+    "x86_64-unknown-linux-gnu": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.2/acars-0.1.2-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "de2b261a8b6baf34c6ebb61f33cedef51f23b22c87dfb8b93c81e40f8f7615c9"
+    },
+    "aarch64-unknown-linux-gnu": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.2/acars-0.1.2-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "8492c92da4f14e1d1b3311828ada5de731259145ddd4af96dc2fde99865ca8d8"
+    },
+    "universal-apple-darwin": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.2/acars-0.1.2-universal-apple-darwin.tar.gz",
+      "sha256": "330428956be8b17737baeff4973672e8b15db240d84d8dbff211718ef2fcf9a3"
+    },
+    "x86_64-pc-windows-msvc": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.2/acars-0.1.2-x86_64-pc-windows-msvc.zip",
+      "sha256": "023dbb83a12d573ab8e7bebf8a4c3ce75ecdaa49d99ae35f339f8aa72c0e8fba"
+    }
+  }
+}

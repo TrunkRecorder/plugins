@@ -5,26 +5,26 @@
   "repository": "https://github.com/connorjfarrell/trunk-plugin-retention",
   "license": "MIT",
   "tier": "community",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "api": 1,
-  "tag": "v0.1.1",
-  "commit": "a705c7c16b60ab3c1dc33d2cc6f14d2af738d97e",
+  "tag": "v0.1.2",
+  "commit": "c4d034915760c34476cf8688547468fec876781d",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/connorjfarrell/trunk-plugin-retention/releases/download/v0.1.1/retention-0.1.1-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "7d50b9e1c6c9f762321e2da1ddd69c3fe4339a6a93c47aca0111871aea920c37"
+      "url": "https://github.com/connorjfarrell/trunk-plugin-retention/releases/download/v0.1.2/retention-0.1.2-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "6231d897571a6e3bd9e09d24ee63f485e0c1527653b20e0059478720c08cfd1c"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/connorjfarrell/trunk-plugin-retention/releases/download/v0.1.1/retention-0.1.1-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "5a3e79a836e4f999652499e4022ef3c0a399253da9d7d515822affdafbd516d8"
+      "url": "https://github.com/connorjfarrell/trunk-plugin-retention/releases/download/v0.1.2/retention-0.1.2-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "2a3a18646c10d3ec5d51497789dc7fc326215936843eb46cf7b379866f93a70f"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/connorjfarrell/trunk-plugin-retention/releases/download/v0.1.1/retention-0.1.1-universal-apple-darwin.tar.gz",
-      "sha256": "4bf31f9be4327bc3bff6403e33b53334852a5f522f9c617750d543e978e49504"
+      "url": "https://github.com/connorjfarrell/trunk-plugin-retention/releases/download/v0.1.2/retention-0.1.2-universal-apple-darwin.tar.gz",
+      "sha256": "200979e543b2cf78c518ac465f7bfb054c1e5c67609824a400a66615d73acf6f"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/connorjfarrell/trunk-plugin-retention/releases/download/v0.1.1/retention-0.1.1-x86_64-pc-windows-msvc.zip",
-      "sha256": "1a7f393234d754a980aca8e294b7ed85544f39967e8edd4430fea3d9428935bb"
+      "url": "https://github.com/connorjfarrell/trunk-plugin-retention/releases/download/v0.1.2/retention-0.1.2-x86_64-pc-windows-msvc.zip",
+      "sha256": "b91e7fe229e5a84f0609c8695b91b31d6e213b4666419ee82d756d7e78cf02d6"
     }
   }
 }

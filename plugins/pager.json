@@ -1,0 +1,30 @@
+{
+  "id": "pager",
+  "name": "Pager",
+  "description": "Decodes POCSAG and FLEX pages from data channels.",
+  "repository": "https://github.com/TrunkRecorder/trunk-plugin-pager",
+  "license": "GPL-2.0-or-later",
+  "tier": "official",
+  "version": "0.1.2",
+  "api": 1,
+  "tag": "v0.1.2",
+  "commit": "68fbd755f66ffbade6441835a4c3691ba82a7338",
+  "assets": {
+    "x86_64-unknown-linux-gnu": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.2/pager-0.1.2-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "9c1e5d316739d55c6ce866a89523bddcaef21c6945a4b5b483eaf0b7b38173a4"
+    },
+    "aarch64-unknown-linux-gnu": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.2/pager-0.1.2-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "8fe874190f3333902411f7a0aab952dec08ef884fab13f4d80d9aeb7c59922a6"
+    },
+    "universal-apple-darwin": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.2/pager-0.1.2-universal-apple-darwin.tar.gz",
+      "sha256": "6eb19c2582d9b5b531398355b0c6c9b58659a95b50e7b675dd6ca2df2b0b21a1"
+    },
+    "x86_64-pc-windows-msvc": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.2/pager-0.1.2-x86_64-pc-windows-msvc.zip",
+      "sha256": "d0de1536ad4b02e44c464191ae7c6e8a89972cda141c1f1a7ce36dd40638eb11"
+    }
+  }
+}
