@@ -93,6 +93,36 @@
       }
     },
     {
+      "id": "iarliveaudio",
+      "name": "IamResponding Live Audio",
+      "description": "Sends Trunk Recorder Pro call audio directly to IamResponding Live Audio channels.",
+      "repository": "https://github.com/IamResponding/trunk-plugin-iarliveaudio",
+      "license": "GPL-3.0-or-later",
+      "tier": "community",
+      "version": "0.2.1",
+      "api": 1,
+      "tag": "v0.2.1",
+      "commit": "04d5cd263f9df8e184d0f6cec7f615e75ae2ed6a",
+      "assets": {
+        "x86_64-unknown-linux-gnu": {
+          "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.2.1/iarliveaudio-0.2.1-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "94ce3f4c61f207d32e4ad08901060ac62e21a0ce67415b5df8d395eb992dc801"
+        },
+        "aarch64-unknown-linux-gnu": {
+          "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.2.1/iarliveaudio-0.2.1-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "32e6c51fc7801165a9ba185fd05d87d863bd0ebe86670727f1f5ac22515ca6f5"
+        },
+        "universal-apple-darwin": {
+          "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.2.1/iarliveaudio-0.2.1-universal-apple-darwin.tar.gz",
+          "sha256": "0d2f7740394b2a6ae946f13dd9c84a93a09af16ae1e39f671529f0e0b1cbc5ee"
+        },
+        "x86_64-pc-windows-msvc": {
+          "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.2.1/iarliveaudio-0.2.1-x86_64-pc-windows-msvc.zip",
+          "sha256": "61e51e6309e8ac5317908c1dda4d2eb1d2f5569109a3d1053ead9c6f3d95cf1f"
+        }
+      }
+    },
+    {
       "id": "icecast-endpoint",
       "name": "Icecast Endpoint",
       "description": "Allows for an Icecast mount, such as Broadcastify, to be used as an audio endpoint.",
