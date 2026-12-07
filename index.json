@@ -395,6 +395,36 @@
       }
     },
     {
+      "id": "trunk-plugin-ais",
+      "name": "AIS",
+      "description": "Decodes AIS ship reports from the two marine AIS channels: a vessel map, NMEA out over UDP, and rescue-beacon alerts.",
+      "repository": "https://github.com/cinsu/trunk-plugin-ais",
+      "license": "MIT",
+      "tier": "community",
+      "version": "0.1.3",
+      "api": 1,
+      "tag": "v0.1.3",
+      "commit": "bc46862a95523d59899a708d41f42bb0c84d6358",
+      "assets": {
+        "x86_64-unknown-linux-gnu": {
+          "url": "https://github.com/cinsu/trunk-plugin-ais/releases/download/v0.1.3/trunk-plugin-ais-0.1.3-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "7edabaa8d653a6605c532c632d5e61f019e5ca9f9d9ebfda81d1da919dde5e7e"
+        },
+        "aarch64-unknown-linux-gnu": {
+          "url": "https://github.com/cinsu/trunk-plugin-ais/releases/download/v0.1.3/trunk-plugin-ais-0.1.3-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "a54a8f49dc759e3cf33bca6c8c2806ab953f02060b730f7f1e8056aec8730533"
+        },
+        "universal-apple-darwin": {
+          "url": "https://github.com/cinsu/trunk-plugin-ais/releases/download/v0.1.3/trunk-plugin-ais-0.1.3-universal-apple-darwin.tar.gz",
+          "sha256": "9439cca55cf7766148b4d225d3b9d94343aea123f8f62493e9ab793a6db4befb"
+        },
+        "x86_64-pc-windows-msvc": {
+          "url": "https://github.com/cinsu/trunk-plugin-ais/releases/download/v0.1.3/trunk-plugin-ais-0.1.3-x86_64-pc-windows-msvc.zip",
+          "sha256": "cda00d1312334f3ade44e7ddb3640d65ff89b62430b8b41c6606fc0d0581b7c5"
+        }
+      }
+    },
+    {
       "id": "trunk-plugin-zello",
       "name": "Zello Streaming",
       "description": "Streams live radio audio to Zello and Zello Work channels.",
