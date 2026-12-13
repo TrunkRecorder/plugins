@@ -461,26 +461,26 @@
       "repository": "https://github.com/kb2ear/trunk-plugin-unit-script",
       "license": "MIT",
       "tier": "community",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "api": 1,
-      "tag": "v0.3.0",
-      "commit": "6960ab754fafd70f831c786395b5f2dac92632a3",
+      "tag": "v0.3.1",
+      "commit": "d57df51073c202d9753672118571b0d04532cbc8",
       "assets": {
         "x86_64-unknown-linux-gnu": {
-          "url": "https://github.com/kb2ear/trunk-plugin-unit-script/releases/download/v0.3.0/unit-script-0.3.0-x86_64-unknown-linux-gnu.tar.gz",
-          "sha256": "e61af0f1223e8cce99ac71d22337c2d0a2a5596e4e622bcca0e7bff5373348a7"
+          "url": "https://github.com/kb2ear/trunk-plugin-unit-script/releases/download/v0.3.1/unit-script-0.3.1-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "b8fbcb8f3b12d99d1b7e031630b4ab6aea373aa3341ab8955d44cab46936ed45"
         },
         "aarch64-unknown-linux-gnu": {
-          "url": "https://github.com/kb2ear/trunk-plugin-unit-script/releases/download/v0.3.0/unit-script-0.3.0-aarch64-unknown-linux-gnu.tar.gz",
-          "sha256": "2417ce006e64682d785f731fd76a39bedaa13910dff5c918677f27a247901613"
+          "url": "https://github.com/kb2ear/trunk-plugin-unit-script/releases/download/v0.3.1/unit-script-0.3.1-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "2876596d0925bdacd02da5931765a94c836c3ec3ceab7f96a784d46b120a0af0"
         },
         "universal-apple-darwin": {
-          "url": "https://github.com/kb2ear/trunk-plugin-unit-script/releases/download/v0.3.0/unit-script-0.3.0-universal-apple-darwin.tar.gz",
-          "sha256": "e006a990dfa8ad4b14b4d4876474470fe0b8a93afde0e169d18984ed7d21072c"
+          "url": "https://github.com/kb2ear/trunk-plugin-unit-script/releases/download/v0.3.1/unit-script-0.3.1-universal-apple-darwin.tar.gz",
+          "sha256": "5f6925503ac985afb716e03d40ff7da8c9db0cde4bd7b66187405c41ecd74332"
         },
         "x86_64-pc-windows-msvc": {
-          "url": "https://github.com/kb2ear/trunk-plugin-unit-script/releases/download/v0.3.0/unit-script-0.3.0-x86_64-pc-windows-msvc.zip",
-          "sha256": "6f12d25009d9f931f76192a3d806cf0599e657f9475085dbe5cdac4de9cbf844"
+          "url": "https://github.com/kb2ear/trunk-plugin-unit-script/releases/download/v0.3.1/unit-script-0.3.1-x86_64-pc-windows-msvc.zip",
+          "sha256": "5ad42329dc9fcc8687d733d0db3ec6dfdf13ec872c2cf3b9fc74ad39c8603bd0"
         }
       }
     },
