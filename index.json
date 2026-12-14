@@ -431,26 +431,26 @@
       "repository": "https://github.com/cinsu/trunk-plugin-zello",
       "license": "MIT",
       "tier": "community",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "api": 1,
-      "tag": "v0.3.1",
-      "commit": "6e07f39a0052c084573b6df62ad1a06557ecf88f",
+      "tag": "v0.3.2",
+      "commit": "13bc89cd03b60b7fe8f193223ced4cba72e5e405",
       "assets": {
         "x86_64-unknown-linux-gnu": {
-          "url": "https://github.com/cinsu/trunk-plugin-zello/releases/download/v0.3.1/trunk-plugin-zello-0.3.1-x86_64-unknown-linux-gnu.tar.gz",
-          "sha256": "1bc3194b439d5851cd09ca73226e8bef694506dc2fa8e79f9dd8c944c1543868"
+          "url": "https://github.com/cinsu/trunk-plugin-zello/releases/download/v0.3.2/trunk-plugin-zello-0.3.2-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "4ed8521ca01b0cb46ff7faaa3a391c505f48fadf96799ab77a4b4ca6b908acb4"
         },
         "aarch64-unknown-linux-gnu": {
-          "url": "https://github.com/cinsu/trunk-plugin-zello/releases/download/v0.3.1/trunk-plugin-zello-0.3.1-aarch64-unknown-linux-gnu.tar.gz",
-          "sha256": "bac8c953370510b57b369a34c13d41089997541c05f69dee20792bdebc8aa3da"
+          "url": "https://github.com/cinsu/trunk-plugin-zello/releases/download/v0.3.2/trunk-plugin-zello-0.3.2-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "0f7de7436e694f4182e9fac719f74443b2d8cea8bf6be4a50ecfc113d7e17522"
         },
         "universal-apple-darwin": {
-          "url": "https://github.com/cinsu/trunk-plugin-zello/releases/download/v0.3.1/trunk-plugin-zello-0.3.1-universal-apple-darwin.tar.gz",
-          "sha256": "476828f53f88db032bce4e5cfecec5503bb36f6d55df3f14497bae880cbe6d9f"
+          "url": "https://github.com/cinsu/trunk-plugin-zello/releases/download/v0.3.2/trunk-plugin-zello-0.3.2-universal-apple-darwin.tar.gz",
+          "sha256": "b8610ae89a81ac797f1d3f58b6b2e6a4e8b55fe9dd4efa42d117522c01172f9c"
         },
         "x86_64-pc-windows-msvc": {
-          "url": "https://github.com/cinsu/trunk-plugin-zello/releases/download/v0.3.1/trunk-plugin-zello-0.3.1-x86_64-pc-windows-msvc.zip",
-          "sha256": "beb636bce6b8620255c96ea09a46dd0a0497a8009afcf8d0cc5d85e4dad09f62"
+          "url": "https://github.com/cinsu/trunk-plugin-zello/releases/download/v0.3.2/trunk-plugin-zello-0.3.2-x86_64-pc-windows-msvc.zip",
+          "sha256": "2acaebaaafaaf3696483f91248883dc7755b068c03346bef53fad1d5fbb38a19"
         }
       }
     },
