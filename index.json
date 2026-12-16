@@ -69,26 +69,26 @@
       "repository": "https://github.com/penguinzephyr/trunk-plugin-decode-rate-alerts",
       "license": "MIT",
       "tier": "community",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "api": 1,
-      "tag": "v0.2.0",
-      "commit": "4ba7566c274c4b2de706db41d34c43b52e6a0890",
+      "tag": "v0.2.1",
+      "commit": "d8925cff953a615019a3ed76c1a50c5f1164e963",
       "assets": {
         "x86_64-unknown-linux-gnu": {
-          "url": "https://github.com/penguinzephyr/trunk-plugin-decode-rate-alerts/releases/download/v0.2.0/decode-rate-notifications-0.2.0-x86_64-unknown-linux-gnu.tar.gz",
-          "sha256": "4b17b093f1f00276a1eed5d56e91a69483a11aa3c79cb709467f6e71c38a5786"
+          "url": "https://github.com/penguinzephyr/trunk-plugin-decode-rate-alerts/releases/download/v0.2.1/decode-rate-notifications-0.2.1-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "ffcc56a022b445e7708e1f965cd1a34dfdf99d9bc8640c91f7e163c5b0846fbb"
         },
         "aarch64-unknown-linux-gnu": {
-          "url": "https://github.com/penguinzephyr/trunk-plugin-decode-rate-alerts/releases/download/v0.2.0/decode-rate-notifications-0.2.0-aarch64-unknown-linux-gnu.tar.gz",
-          "sha256": "d3dd694982fe9e06d834dfb1a78ee2f3fe4d3c01bf3e10410b5f9a780feb6338"
+          "url": "https://github.com/penguinzephyr/trunk-plugin-decode-rate-alerts/releases/download/v0.2.1/decode-rate-notifications-0.2.1-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "3ca776100e1ec3caf5da1c6dca1d44939c1378b811f1a14084297ab793d59980"
         },
         "universal-apple-darwin": {
-          "url": "https://github.com/penguinzephyr/trunk-plugin-decode-rate-alerts/releases/download/v0.2.0/decode-rate-notifications-0.2.0-universal-apple-darwin.tar.gz",
-          "sha256": "ef20a5e2d8bf3d4a80185481c228096c5cdec9f8bddfa880ae58ff6632bba39c"
+          "url": "https://github.com/penguinzephyr/trunk-plugin-decode-rate-alerts/releases/download/v0.2.1/decode-rate-notifications-0.2.1-universal-apple-darwin.tar.gz",
+          "sha256": "ed0a8ee6cd6623d30e96ec11a39c9d342eabde60774a8762c50b0c829e8ddf28"
         },
         "x86_64-pc-windows-msvc": {
-          "url": "https://github.com/penguinzephyr/trunk-plugin-decode-rate-alerts/releases/download/v0.2.0/decode-rate-notifications-0.2.0-x86_64-pc-windows-msvc.zip",
-          "sha256": "0423d5ce605b8f8fe3792e509475540604ffc63ae1373b00ac26848faad57c04"
+          "url": "https://github.com/penguinzephyr/trunk-plugin-decode-rate-alerts/releases/download/v0.2.1/decode-rate-notifications-0.2.1-x86_64-pc-windows-msvc.zip",
+          "sha256": "8adf2ac3379c9863b6d86175d12e92e366708bdcadff9d4025c2033b008765d6"
         }
       }
     },
