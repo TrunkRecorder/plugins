@@ -395,6 +395,36 @@
       }
     },
     {
+      "id": "transcribe",
+      "name": "Transcribe",
+      "description": "Transcribes recorded calls with a hosted speech-to-text service (Deepgram, OpenAI, Groq, AssemblyAI, ElevenLabs), within limits you set.",
+      "repository": "https://github.com/TrunkRecorder/trunk-plugin-transcribe",
+      "license": "GPL-3.0-or-later",
+      "tier": "official",
+      "version": "0.1.0",
+      "api": 1,
+      "tag": "v0.1.0",
+      "commit": "919073a2b9812551e1e5d17ef347a96bdbeedfd3",
+      "assets": {
+        "x86_64-unknown-linux-gnu": {
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.1.0/transcribe-0.1.0-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "bcc9f8bd50f1c6bdf3074b0baec92f12ec504a0beea5d1f09608358ce79701b1"
+        },
+        "aarch64-unknown-linux-gnu": {
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.1.0/transcribe-0.1.0-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "93d964b34ba118e8cd403e6db1393d1b2f09c419d025c64de22b1a6fa924df82"
+        },
+        "universal-apple-darwin": {
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.1.0/transcribe-0.1.0-universal-apple-darwin.tar.gz",
+          "sha256": "add9c47d547df57fa2de2cad59830bc404e9370bd20cae26f91be73976702fc1"
+        },
+        "x86_64-pc-windows-msvc": {
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.1.0/transcribe-0.1.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "977cbbcbea9151491699a90f20b0b2bb0b8828c3b2537c173a50397f7f9117cb"
+        }
+      }
+    },
+    {
       "id": "trunk-plugin-ais",
       "name": "AIS",
       "description": "Decodes AIS ship reports from the two marine AIS channels: a vessel map, sharing with MarineTraffic and other AIS networks, and rescue-beacon alerts.",
