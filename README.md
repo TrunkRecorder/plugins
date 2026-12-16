@@ -17,6 +17,7 @@ users get is what was reviewed.
 | [Notifications](https://github.com/TrunkRecorder/trunk-plugin-notify) | official | Sends a notification when it hears a signal or tone, an emergency, or a new talkgroup or radio: to Discord, Slack, ntfy, a webhook or a command |
 | [Pager](https://github.com/TrunkRecorder/trunk-plugin-pager) | official | Decodes POCSAG and FLEX pages from paging channels and keeps them with their calls |
 | [ACARS](https://github.com/TrunkRecorder/trunk-plugin-acars) | official | Decodes ACARS messages from airband channels and keeps them with their calls |
+| [Transcribe](https://github.com/TrunkRecorder/trunk-plugin-transcribe) | official | Transcribes recorded calls with a hosted speech-to-text service, and keeps the text with them |
 
 To write a plugin, start from the
 [plugin template](https://github.com/TrunkRecorder/trunk-plugin-template), and read
