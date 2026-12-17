@@ -310,26 +310,26 @@
       "repository": "https://github.com/cofire719/trunk-plugin-prometheus",
       "license": "MIT",
       "tier": "community",
-      "version": "0.1.0",
+      "version": "0.2.1",
       "api": 1,
-      "tag": "v0.1.0",
-      "commit": "b82fc9db34ce05bf86696532fdecd05e1bdff9d5",
+      "tag": "v0.2.1",
+      "commit": "7e9328ed895fed91fcc09343e4e3f69aa61a6aad",
       "assets": {
         "x86_64-unknown-linux-gnu": {
-          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.1.0/prometheus-0.1.0-x86_64-unknown-linux-gnu.tar.gz",
-          "sha256": "aa3b4baabd6acc405e3f690c65bf785400401444f7967847accc7f0b26beb5bd"
+          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.2.1/prometheus-0.2.1-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "3823f47c720ce7d337d860262b71d76794bbf80f4211d67ee07b388692ae8d16"
         },
         "aarch64-unknown-linux-gnu": {
-          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.1.0/prometheus-0.1.0-aarch64-unknown-linux-gnu.tar.gz",
-          "sha256": "2e9355be77e5af15fda272973bf485c6187956a06f3a8a5be88fc84f7244580c"
+          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.2.1/prometheus-0.2.1-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "d43fa0cf3dd8b7c8916d9f580532de0ed3b97a2f0452b1270c2a1bc8be58e4d2"
         },
         "universal-apple-darwin": {
-          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.1.0/prometheus-0.1.0-universal-apple-darwin.tar.gz",
-          "sha256": "d9b030e47397dc9135a2b1986c0d19314d9d6a6a91320c25aabd0e0263080523"
+          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.2.1/prometheus-0.2.1-universal-apple-darwin.tar.gz",
+          "sha256": "f0eb6a6a5f450bbc08aa66a8fd1e7ef50039a9db367459fb409a92836161bc4e"
         },
         "x86_64-pc-windows-msvc": {
-          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.1.0/prometheus-0.1.0-x86_64-pc-windows-msvc.zip",
-          "sha256": "e960c3d61b6e066b1190ce892909858b216310f3d6f849046e8e8ca4a376bc31"
+          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.2.1/prometheus-0.2.1-x86_64-pc-windows-msvc.zip",
+          "sha256": "1ebfc3f1b3373b1fd0891e1a360768c26741a76220ca3c55f14b0167e5d6f271"
         }
       }
     },
