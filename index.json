@@ -304,6 +304,36 @@
       }
     },
     {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "description": "Serves Trunk Recorder Pro's call, site and decode statistics at /metrics for Prometheus and Grafana.",
+      "repository": "https://github.com/cofire719/trunk-plugin-prometheus",
+      "license": "MIT",
+      "tier": "community",
+      "version": "0.1.0",
+      "api": 1,
+      "tag": "v0.1.0",
+      "commit": "b82fc9db34ce05bf86696532fdecd05e1bdff9d5",
+      "assets": {
+        "x86_64-unknown-linux-gnu": {
+          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.1.0/prometheus-0.1.0-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "aa3b4baabd6acc405e3f690c65bf785400401444f7967847accc7f0b26beb5bd"
+        },
+        "aarch64-unknown-linux-gnu": {
+          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.1.0/prometheus-0.1.0-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "2e9355be77e5af15fda272973bf485c6187956a06f3a8a5be88fc84f7244580c"
+        },
+        "universal-apple-darwin": {
+          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.1.0/prometheus-0.1.0-universal-apple-darwin.tar.gz",
+          "sha256": "d9b030e47397dc9135a2b1986c0d19314d9d6a6a91320c25aabd0e0263080523"
+        },
+        "x86_64-pc-windows-msvc": {
+          "url": "https://github.com/cofire719/trunk-plugin-prometheus/releases/download/v0.1.0/prometheus-0.1.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "e960c3d61b6e066b1190ce892909858b216310f3d6f849046e8e8ca4a376bc31"
+        }
+      }
+    },
+    {
       "id": "rdioscanner",
       "name": "Rdio Scanner",
       "description": "Uploads recorded calls to an Rdio Scanner server.",
