@@ -5,26 +5,26 @@
   "repository": "https://github.com/TrunkRecorder/trunk-plugin-acars",
   "license": "GPL-2.0-or-later",
   "tier": "official",
-  "version": "0.1.2",
-  "api": 1,
-  "tag": "v0.1.2",
-  "commit": "8b97b077fc59fe3b3fb876dce7a01950a597e378",
+  "version": "0.1.3",
+  "api": 2,
+  "tag": "v0.1.3",
+  "commit": "8c6bd1d3cae4febc8918ad284bcfd353fba5503e",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.2/acars-0.1.2-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "de2b261a8b6baf34c6ebb61f33cedef51f23b22c87dfb8b93c81e40f8f7615c9"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.3/acars-0.1.3-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "9eaff84bd03bc9a8130f4f6473c7fdd894e9142d802e068e84d031c5e47a5d98"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.2/acars-0.1.2-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "8492c92da4f14e1d1b3311828ada5de731259145ddd4af96dc2fde99865ca8d8"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.3/acars-0.1.3-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "3402b574a83579bc2a2ac261591c3c898e3d82e63334583922a876ef85d54203"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.2/acars-0.1.2-universal-apple-darwin.tar.gz",
-      "sha256": "330428956be8b17737baeff4973672e8b15db240d84d8dbff211718ef2fcf9a3"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.3/acars-0.1.3-universal-apple-darwin.tar.gz",
+      "sha256": "6041abd3875912fb94239cad241a4464390dd149dc7779ee9d40f3abb38e4467"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.2/acars-0.1.2-x86_64-pc-windows-msvc.zip",
-      "sha256": "023dbb83a12d573ab8e7bebf8a4c3ce75ecdaa49d99ae35f339f8aa72c0e8fba"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-acars/releases/download/v0.1.3/acars-0.1.3-x86_64-pc-windows-msvc.zip",
+      "sha256": "de31fcf607c48964b757c532482ee23d33540c9db04f27597bf7b8650cefc150"
     }
   }
 }

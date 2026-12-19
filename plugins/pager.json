@@ -5,26 +5,26 @@
   "repository": "https://github.com/TrunkRecorder/trunk-plugin-pager",
   "license": "GPL-2.0-or-later",
   "tier": "official",
-  "version": "0.1.2",
-  "api": 1,
-  "tag": "v0.1.2",
-  "commit": "68fbd755f66ffbade6441835a4c3691ba82a7338",
+  "version": "0.1.3",
+  "api": 2,
+  "tag": "v0.1.3",
+  "commit": "5c88d3385148fc27c28beeaf60e4e9ccfe337876",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.2/pager-0.1.2-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "9c1e5d316739d55c6ce866a89523bddcaef21c6945a4b5b483eaf0b7b38173a4"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.3/pager-0.1.3-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "f48903e5cdf3b40a2679e97fb90d79f03be673b40d563644da201a7d71893330"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.2/pager-0.1.2-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "8fe874190f3333902411f7a0aab952dec08ef884fab13f4d80d9aeb7c59922a6"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.3/pager-0.1.3-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "e6b230ee645ee587d98d923db670020b3879578f57b3dfabf9a4cf36b5e6f653"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.2/pager-0.1.2-universal-apple-darwin.tar.gz",
-      "sha256": "6eb19c2582d9b5b531398355b0c6c9b58659a95b50e7b675dd6ca2df2b0b21a1"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.3/pager-0.1.3-universal-apple-darwin.tar.gz",
+      "sha256": "d9302295a2007ba45230291bb34f858947a944939b4fddfe13b6ae30059d8483"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.2/pager-0.1.2-x86_64-pc-windows-msvc.zip",
-      "sha256": "d0de1536ad4b02e44c464191ae7c6e8a89972cda141c1f1a7ce36dd40638eb11"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-pager/releases/download/v0.1.3/pager-0.1.3-x86_64-pc-windows-msvc.zip",
+      "sha256": "280a6975f3112ba79520b8bf22266ffc1969ae278ea356a9f7ea2aedbe634d56"
     }
   }
 }
