@@ -64,6 +64,7 @@ class Validate(unittest.TestCase):
     def test_tag_version_api_commit(self):
         self.assertTrue(registry.validate(entry(tag="1.2.0")))
         self.assertTrue(registry.validate(entry(api=99)))
+        self.assertFalse(registry.validate(entry(api=2)), "API 2: SDK 0.24.0, plugin copies")
         self.assertTrue(registry.validate(entry(commit="abc123")))
         self.assertTrue(registry.validate(entry(version="1.2")))
 

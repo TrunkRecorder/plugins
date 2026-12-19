@@ -73,7 +73,9 @@ tier.
 ```
 
 - `name`, `description`, `homepage`, `license` and `api` are what the
-  plugin's `--describe` says. `homepage` is optional.
+  plugin's `--describe` says. `homepage` is optional. `api` is 1, or 2 for a
+  plugin built on SDK 0.24.0 or later: a recorder older than plugin copies
+  shows that one as needing a newer Trunk Recorder Pro and won't install it.
 - `tier` is `official` for plugins maintained with the recorder, in the
   TrunkRecorder organization, and `community` for everyone else's. The store
   shows which is which.
