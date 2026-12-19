@@ -5,26 +5,26 @@
   "repository": "https://github.com/TrunkRecorder/trunk-plugin-simplestream",
   "license": "GPL-3.0-or-later",
   "tier": "official",
-  "version": "0.1.9",
-  "api": 1,
-  "tag": "v0.1.9",
-  "commit": "bc918608df7ccfd24aeb200bef6accb5238c8f7e",
+  "version": "0.2.0",
+  "api": 2,
+  "tag": "v0.2.0",
+  "commit": "67f19eaf639b80842da4b14d3cdecae906f472e1",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-simplestream/releases/download/v0.1.9/simplestream-0.1.9-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "9618f85942ee721f2b96a26c300551085f70e6484e0fc45f9b9566544621d27e"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-simplestream/releases/download/v0.2.0/simplestream-0.2.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "5b3a15bc441ba2494da6ff2972309276efdff0392bfc21bc1936fea69c1c4b7d"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-simplestream/releases/download/v0.1.9/simplestream-0.1.9-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "342252f745dd120d71b8b20416f2e25b844f2cdc192a12af7b61112c63533abb"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-simplestream/releases/download/v0.2.0/simplestream-0.2.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "996d68107f15eba3c3752f3e92eab0fe01462b2d57bfdcea96b00682d5d91358"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-simplestream/releases/download/v0.1.9/simplestream-0.1.9-universal-apple-darwin.tar.gz",
-      "sha256": "0cc0fc4382636b7774e5d689050a5e44c7502fe835c659e8f4a7e8c01b1f0bf0"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-simplestream/releases/download/v0.2.0/simplestream-0.2.0-universal-apple-darwin.tar.gz",
+      "sha256": "c6b24f8c6e263fca8068ea9ebe942583a23311faa595dcb32ae439b964510d54"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-simplestream/releases/download/v0.1.9/simplestream-0.1.9-x86_64-pc-windows-msvc.zip",
-      "sha256": "428fb31eb59f72338340249f4a6bece1c01ed9f1392834f2cd9cfe99b48d35fa"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-simplestream/releases/download/v0.2.0/simplestream-0.2.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "4e4a5dee4fb760149aaa98b092fc257456152b16da57cdf63505b6c5743e7867"
     }
   }
 }

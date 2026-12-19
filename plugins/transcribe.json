@@ -5,26 +5,26 @@
   "repository": "https://github.com/TrunkRecorder/trunk-plugin-transcribe",
   "license": "GPL-3.0-or-later",
   "tier": "official",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "api": 2,
-  "tag": "v0.2.0",
-  "commit": "5bf489d75a071258648d26ef22520ecdffaae3f0",
+  "tag": "v0.2.1",
+  "commit": "bc49070c2620905a956ddbdd75587564ff9bfc57",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.2.0/transcribe-0.2.0-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "04cbbb397c6e653b90774f046b49665e5ca4739f0b549733cdc131e0b166a806"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.2.1/transcribe-0.2.1-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "c1bb34a840079d692cb5aee9858aa79a301e443c61dbdc54454e05aecd875564"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.2.0/transcribe-0.2.0-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "9d7a7c0ee2ae18123c3a191b5a4a7bffd6c0f010d9e1307fd0d47384bae3219b"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.2.1/transcribe-0.2.1-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "d2a63437d46c655519825b180502374b41ff008d4061c07105260d407be4427a"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.2.0/transcribe-0.2.0-universal-apple-darwin.tar.gz",
-      "sha256": "bef858bb983e2a9533938e4864dcd3267cafa76af5d613217b806436cca0bd85"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.2.1/transcribe-0.2.1-universal-apple-darwin.tar.gz",
+      "sha256": "123fb8c2c3820dbf414ed8fefe126ac0d7a1e531d4058016362a7080b5a1890e"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.2.0/transcribe-0.2.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "775b09b8d95fabe05786bbafa192d21d6a8f8add67f7852101ec7a17aeecf97f"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-transcribe/releases/download/v0.2.1/transcribe-0.2.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "940ef6ae9a262fd18a20b19808ec7db9f44905c5f677639d3e2d12c5de3d64a6"
     }
   }
 }
