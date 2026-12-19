@@ -31,8 +31,9 @@ ROOT = Path(__file__).resolve().parent.parent
 PLUGINS = ROOT / "plugins"
 INDEX = ROOT / "index.json"
 
-# The plugin protocol versions (`api`) the registry lists.
-API_VERSIONS = {1}
+# The plugin protocol versions (`api`) the registry lists. 2: SDK 0.24.0 (plugin
+# copies); a recorder older than that shows one as needing a newer recorder.
+API_VERSIONS = {1, 2}
 # What the template's release workflow builds, and the archive each comes in.
 TARGETS = {
     "x86_64-unknown-linux-gnu": "tar.gz",
