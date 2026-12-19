@@ -6,26 +6,26 @@
   "homepage": "https://openmhz.com",
   "license": "GPL-3.0-or-later",
   "tier": "official",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "api": 2,
-  "tag": "v0.3.0",
-  "commit": "23ff58c8721a1311ece0fe0973ef932356711446",
+  "tag": "v0.4.0",
+  "commit": "813671605c6c4b6835c69dada05b49113654fda8",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-openmhz/releases/download/v0.3.0/openmhz-0.3.0-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "e1129c406d241dda33b68507cd333680916bec30980cbee679c8ad0ba794ee21"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-openmhz/releases/download/v0.4.0/openmhz-0.4.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "1faad73d950447377ec52f6b53ad524a658f30a9c8b6d6f3622d905d8fca0b97"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-openmhz/releases/download/v0.3.0/openmhz-0.3.0-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "4abf4688aadab0a4e4f1687b52322d6f2c01b10c01601d6e900de1396ea1b702"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-openmhz/releases/download/v0.4.0/openmhz-0.4.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "703ccf5e98014e16b1d0464c05ff4f3cf2f88a10b203c3262aea480ec86a6e59"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-openmhz/releases/download/v0.3.0/openmhz-0.3.0-universal-apple-darwin.tar.gz",
-      "sha256": "3a083335d0734648e45ee96e3d20664f7944daf9d958fbb3e7bae2556fa42c15"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-openmhz/releases/download/v0.4.0/openmhz-0.4.0-universal-apple-darwin.tar.gz",
+      "sha256": "5ec657de5e57032e1587384d90fceb53316306e370b02350c06fe9157d3ee27b"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-openmhz/releases/download/v0.3.0/openmhz-0.3.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "67fdce2479954b443182868fce7585bec6bd1b113b9b3be1abe1c742cbbf4a63"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-openmhz/releases/download/v0.4.0/openmhz-0.4.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "75b0f6fc14e62f3cbe691fda04e63ca7643cffbd3d3ed958b754a4e44a8c9176"
     }
   }
 }
