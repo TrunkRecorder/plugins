@@ -1,0 +1,30 @@
+{
+  "id": "client-transcripts",
+  "name": "Client transcripts",
+  "description": "Keeps the transcripts that apps connected to the recorder make with their calls, for recorders that run no transcriber.",
+  "repository": "https://github.com/jlutz33/trunk-plugin-client-transcripts",
+  "license": "MIT",
+  "tier": "community",
+  "version": "0.1.0",
+  "api": 1,
+  "tag": "v0.1.0",
+  "commit": "60def1782a7523d0749cc3e23e98a10c621e9df1",
+  "assets": {
+    "x86_64-unknown-linux-gnu": {
+      "url": "https://github.com/jlutz33/trunk-plugin-client-transcripts/releases/download/v0.1.0/client-transcripts-0.1.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "85f478974520bb7cfdea0f7d7c93e4e0059f065699c53bcf0dfd58f509a95714"
+    },
+    "aarch64-unknown-linux-gnu": {
+      "url": "https://github.com/jlutz33/trunk-plugin-client-transcripts/releases/download/v0.1.0/client-transcripts-0.1.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "2085aaf5705f26f16cc4a9c235f473a0f95f61d3b1fc37391f383cc6b183c31c"
+    },
+    "universal-apple-darwin": {
+      "url": "https://github.com/jlutz33/trunk-plugin-client-transcripts/releases/download/v0.1.0/client-transcripts-0.1.0-universal-apple-darwin.tar.gz",
+      "sha256": "dffbd5756eab36ef0183a21e6c6ea98f65969b4f64b1de80030d84385239827c"
+    },
+    "x86_64-pc-windows-msvc": {
+      "url": "https://github.com/jlutz33/trunk-plugin-client-transcripts/releases/download/v0.1.0/client-transcripts-0.1.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "037ed14629b6b8ee044ec485778aab89fa6ecd91aa44cb03a740a147ce4e83a0"
+    }
+  }
+}
