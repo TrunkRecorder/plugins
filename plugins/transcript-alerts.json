@@ -1,0 +1,30 @@
+{
+  "id": "transcript-alerts",
+  "name": "Transcript alerts",
+  "description": "Sends a push message (ntfy, Discord, Slack or a webhook) when chosen words are said in a transcript.",
+  "repository": "https://github.com/cofire719/trunk-plugin-transcript-alerts",
+  "license": "MIT",
+  "tier": "community",
+  "version": "0.2.0",
+  "api": 1,
+  "tag": "v0.2.0",
+  "commit": "07a83c24976268892e153229e39482079cb4e436",
+  "assets": {
+    "x86_64-unknown-linux-gnu": {
+      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.2.0/transcript-alerts-0.2.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "822da45ee4d2cd021d45c249831ab80cbab0a0aa13ca513fa58213d850f59746"
+    },
+    "aarch64-unknown-linux-gnu": {
+      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.2.0/transcript-alerts-0.2.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "ea44b64d05307dffa48897f97e7adbc0feb1e2b732c8944bd18eb40fe7577ee5"
+    },
+    "universal-apple-darwin": {
+      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.2.0/transcript-alerts-0.2.0-universal-apple-darwin.tar.gz",
+      "sha256": "deda42b7bb8f8b46475f09b5ee8306bd0566855f36366762a1b32f4bc6b66d02"
+    },
+    "x86_64-pc-windows-msvc": {
+      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.2.0/transcript-alerts-0.2.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "9d09697caf31fa3f03c8a63a7a61717ae6fbf2ab2ac764238437b2368c814595"
+    }
+  }
+}
