@@ -5,26 +5,26 @@
   "repository": "https://github.com/cofire719/trunk-plugin-transcript-alerts",
   "license": "MIT",
   "tier": "community",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "api": 1,
-  "tag": "v0.1.0",
-  "commit": "b1284809821072793c3936caafe12b977cb03eeb",
+  "tag": "v0.2.0",
+  "commit": "07a83c24976268892e153229e39482079cb4e436",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.1.0/transcript-alerts-0.1.0-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "a1aab21ba510e738c10bee2339706ac65726f59205ffc2fe973bdebf60535733"
+      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.2.0/transcript-alerts-0.2.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "822da45ee4d2cd021d45c249831ab80cbab0a0aa13ca513fa58213d850f59746"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.1.0/transcript-alerts-0.1.0-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "f74adfd57735b806bb7766f1f163bed3321af4eeb2958fdf40d8f22cfb8ff36b"
+      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.2.0/transcript-alerts-0.2.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "ea44b64d05307dffa48897f97e7adbc0feb1e2b732c8944bd18eb40fe7577ee5"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.1.0/transcript-alerts-0.1.0-universal-apple-darwin.tar.gz",
-      "sha256": "bbcf380ee32bc60bd659c4200cd7d1466ae6ccab6b63eb0411e501ee2cdaf25e"
+      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.2.0/transcript-alerts-0.2.0-universal-apple-darwin.tar.gz",
+      "sha256": "deda42b7bb8f8b46475f09b5ee8306bd0566855f36366762a1b32f4bc6b66d02"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.1.0/transcript-alerts-0.1.0-x86_64-pc-windows-msvc.zip",
-      "sha256": "4bda388e69ffa3de2a087ff8ba453e4b3402cb0b61e55c6f4c6183a57a0e247c"
+      "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.2.0/transcript-alerts-0.2.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "9d09697caf31fa3f03c8a63a7a61717ae6fbf2ab2ac764238437b2368c814595"
     }
   }
 }
