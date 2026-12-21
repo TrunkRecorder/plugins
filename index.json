@@ -485,6 +485,36 @@
       }
     },
     {
+      "id": "transcript-alerts",
+      "name": "Transcript alerts",
+      "description": "Sends a push message (ntfy, Discord, Slack or a webhook) when chosen words are said in a transcript.",
+      "repository": "https://github.com/cofire719/trunk-plugin-transcript-alerts",
+      "license": "MIT",
+      "tier": "community",
+      "version": "0.1.0",
+      "api": 1,
+      "tag": "v0.1.0",
+      "commit": "b1284809821072793c3936caafe12b977cb03eeb",
+      "assets": {
+        "x86_64-unknown-linux-gnu": {
+          "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.1.0/transcript-alerts-0.1.0-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "a1aab21ba510e738c10bee2339706ac65726f59205ffc2fe973bdebf60535733"
+        },
+        "aarch64-unknown-linux-gnu": {
+          "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.1.0/transcript-alerts-0.1.0-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "f74adfd57735b806bb7766f1f163bed3321af4eeb2958fdf40d8f22cfb8ff36b"
+        },
+        "universal-apple-darwin": {
+          "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.1.0/transcript-alerts-0.1.0-universal-apple-darwin.tar.gz",
+          "sha256": "bbcf380ee32bc60bd659c4200cd7d1466ae6ccab6b63eb0411e501ee2cdaf25e"
+        },
+        "x86_64-pc-windows-msvc": {
+          "url": "https://github.com/cofire719/trunk-plugin-transcript-alerts/releases/download/v0.1.0/transcript-alerts-0.1.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "4bda388e69ffa3de2a087ff8ba453e4b3402cb0b61e55c6f4c6183a57a0e247c"
+        }
+      }
+    },
+    {
       "id": "trunk-plugin-ais",
       "name": "AIS",
       "description": "Decodes AIS ship reports from the two marine AIS channels: a vessel map, sharing with MarineTraffic and other AIS networks, and rescue-beacon alerts.",
