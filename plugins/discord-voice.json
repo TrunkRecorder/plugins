@@ -1,0 +1,30 @@
+{
+  "id": "discord-voice",
+  "name": "Discord Voice",
+  "description": "Plays radio calls into a Discord voice channel, with a bot of your own.",
+  "repository": "https://github.com/cofire719/trunk-plugin-discord-voice",
+  "license": "MIT",
+  "tier": "community",
+  "version": "0.1.1",
+  "api": 1,
+  "tag": "v0.1.1",
+  "commit": "a29c8fa0003f18378c783b54c98c09748a0e9609",
+  "assets": {
+    "x86_64-unknown-linux-gnu": {
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.1.1/discord-voice-0.1.1-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "fa9494e9153f758e5deccfa7f26f324a11685b1033c053a5699eebb04c4f32fb"
+    },
+    "aarch64-unknown-linux-gnu": {
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.1.1/discord-voice-0.1.1-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "87d0de96a98ee304db872807e029f4d0816e4a2f2f7edb943d6c56eef91e2d3e"
+    },
+    "universal-apple-darwin": {
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.1.1/discord-voice-0.1.1-universal-apple-darwin.tar.gz",
+      "sha256": "f92ef02aa2c7bc742d0d1c70c57a4f60595fedf1c497437a27ffc8940268de72"
+    },
+    "x86_64-pc-windows-msvc": {
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.1.1/discord-voice-0.1.1-x86_64-pc-windows-msvc.zip",
+      "sha256": "5d3b068c0650b7325655e1c63730f24af2b121a5a54c9c92b66f4d6e46ca1e1c"
+    }
+  }
+}
