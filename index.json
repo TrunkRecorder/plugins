@@ -159,26 +159,26 @@
       "repository": "https://github.com/jschmall/icecast-endpoint",
       "license": "MIT",
       "tier": "community",
-      "version": "0.6.3",
+      "version": "0.7.0",
       "api": 1,
-      "tag": "v0.6.3",
-      "commit": "fe002e25f63385ed177d733afac86573794c34b0",
+      "tag": "v0.7.0",
+      "commit": "1178dcc8abd7865bc6dc4ce8f75ef82031ebceef",
       "assets": {
         "x86_64-unknown-linux-gnu": {
-          "url": "https://github.com/jschmall/icecast-endpoint/releases/download/v0.6.3/icecast-endpoint-0.6.3-x86_64-unknown-linux-gnu.tar.gz",
-          "sha256": "ed074764fd040644ffb63abda17a29d8a1c77a2e5130c0a9d203852149a62889"
+          "url": "https://github.com/jschmall/icecast-endpoint/releases/download/v0.7.0/icecast-endpoint-0.7.0-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "d87cb4d22d3e21b710831f646133add10bd788960de4a86b64874692b1cf2aee"
         },
         "aarch64-unknown-linux-gnu": {
-          "url": "https://github.com/jschmall/icecast-endpoint/releases/download/v0.6.3/icecast-endpoint-0.6.3-aarch64-unknown-linux-gnu.tar.gz",
-          "sha256": "1cec6789d835a9a4cf8d3eedc4ee5edd8c98e535b072cc5e074061aec04689aa"
+          "url": "https://github.com/jschmall/icecast-endpoint/releases/download/v0.7.0/icecast-endpoint-0.7.0-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "30a2de5a7cf7c853bd3ab9f8eda0491b900bb7c5a589614c4d8bde2d690e2f2d"
         },
         "universal-apple-darwin": {
-          "url": "https://github.com/jschmall/icecast-endpoint/releases/download/v0.6.3/icecast-endpoint-0.6.3-universal-apple-darwin.tar.gz",
-          "sha256": "fbd524658ef566aa1795755cc366ae5d41b6a7a913860448687a2b8d66b27931"
+          "url": "https://github.com/jschmall/icecast-endpoint/releases/download/v0.7.0/icecast-endpoint-0.7.0-universal-apple-darwin.tar.gz",
+          "sha256": "aa7224734f68205e3759945d46742f25ac595d4d9f612729ad5f6bd8021f6049"
         },
         "x86_64-pc-windows-msvc": {
-          "url": "https://github.com/jschmall/icecast-endpoint/releases/download/v0.6.3/icecast-endpoint-0.6.3-x86_64-pc-windows-msvc.zip",
-          "sha256": "c972756d0852c32245f49ae17756076653ad70343a4fa713c8540ba0639b4e3e"
+          "url": "https://github.com/jschmall/icecast-endpoint/releases/download/v0.7.0/icecast-endpoint-0.7.0-x86_64-pc-windows-msvc.zip",
+          "sha256": "366f25864a2efc904b3cd6969d2808e5df040b4cc115e4fcd3eac0b153390476"
         }
       }
     },
