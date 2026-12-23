@@ -1,30 +1,30 @@
 {
   "id": "iarliveaudio",
   "name": "IamResponding Live Audio",
-  "description": "Sends Trunk Recorder Pro call audio directly to IamResponding Live Audio channels.",
+  "description": "Sends Trunk Recorder Pro call audio directly to IamResponding Live Audio channels. Trunk Recorder Pro's own plugin delay must be none for this plugin to get audio. To send delayed audio to IaR, set Delay (seconds) on this plugin's IaR channel settings instead.",
   "repository": "https://github.com/IamResponding/trunk-plugin-iarliveaudio",
   "license": "GPL-3.0-or-later",
   "tier": "community",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "api": 1,
-  "tag": "v0.2.2",
-  "commit": "9bc10349f842a435b95f9b9dc9eb2a6698e08368",
+  "tag": "v0.3.0",
+  "commit": "eb28d705e1ae27250d75c5363d82763f41c0b2cd",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.2.2/iarliveaudio-0.2.2-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "2845b8ebab845c4923366574f0a3d7f821943e426e5ac3bd66e216d242dd74b8"
+      "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.3.0/iarliveaudio-0.3.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "4af8ac1dba619b257c25a59a8b0934069a5b0bff12dc2ae49cb1c05e5e661b8e"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.2.2/iarliveaudio-0.2.2-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "354a96dcd4b330463363483368fa2eee62a9d959e7150c46e8f343f159acfeb5"
+      "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.3.0/iarliveaudio-0.3.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "292b2792a6b23f33530009d7849c76923761447958e82cddc9b8ca46b0f45f48"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.2.2/iarliveaudio-0.2.2-universal-apple-darwin.tar.gz",
-      "sha256": "9b3420939457f14dc25975fc4986c47d3326069dce06cf638e6c34b95f089891"
+      "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.3.0/iarliveaudio-0.3.0-universal-apple-darwin.tar.gz",
+      "sha256": "444109a5199d8a9e0aac08e9e04f4ce3d8389aa552e5d1c150cbcde9338fe252"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.2.2/iarliveaudio-0.2.2-x86_64-pc-windows-msvc.zip",
-      "sha256": "ed68256bdfa509d73fe1fe16d3fa9931f80a0110c6ee1f1954937e7612f56381"
+      "url": "https://github.com/IamResponding/trunk-plugin-iarliveaudio/releases/download/v0.3.0/iarliveaudio-0.3.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "1356c6c89b435ef75d0ab74f839e7edd03a8310a249524d0dcbd41b372cc6b3f"
     }
   }
 }
