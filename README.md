@@ -18,6 +18,7 @@ users get is what was reviewed.
 | [Pager](https://github.com/TrunkRecorder/trunk-plugin-pager) | official | Decodes POCSAG and FLEX pages from paging channels and keeps them with their calls |
 | [ACARS](https://github.com/TrunkRecorder/trunk-plugin-acars) | official | Decodes ACARS messages from airband channels and keeps them with their calls |
 | [Transcribe](https://github.com/TrunkRecorder/trunk-plugin-transcribe) | official | Transcribes recorded calls with a hosted speech-to-text service, and keeps the text with them |
+| [radio2text](https://github.com/TrunkRecorder/trunk-plugin-radio2text) | official | Sends a varied sample of your calls to radio2text, an open speech-to-text dataset for public safety radio |
 
 To write a plugin, start from the
 [plugin template](https://github.com/TrunkRecorder/trunk-plugin-template), and read

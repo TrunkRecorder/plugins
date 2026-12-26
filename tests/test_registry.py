@@ -98,6 +98,10 @@ class Manifest(unittest.TestCase):
         for t in ["tap.nothing", "tap.", "product.", "product.Page"]:
             self.assertTrue(registry.check_manifest(self.manifest(subscribe=[t]), entry()), t)
 
+    def test_audio_formats(self):
+        self.assertEqual(registry.check_manifest(self.manifest(audio_formats=["wav", "m4a", "frames"]), entry()), [])
+        self.assertTrue(registry.check_manifest(self.manifest(audio_formats=["mp3"]), entry()))
+
 
 class Sums(unittest.TestCase):
     def test_parse(self):
