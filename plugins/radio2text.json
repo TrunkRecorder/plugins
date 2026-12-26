@@ -6,26 +6,26 @@
   "homepage": "https://radio2text.com",
   "license": "MIT",
   "tier": "official",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "api": 2,
-  "tag": "v0.1.2",
-  "commit": "c45695a5504c38eb3957d00cfab0ded41d7df590",
+  "tag": "v0.1.3",
+  "commit": "5c864181138b5327cb4e0ce33f100ca48f0751f1",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.2/radio2text-0.1.2-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "4683f47fe1228a4a03c21afb3cfdb5a02fa81e296452452cd5f5de439910b5c3"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.3/radio2text-0.1.3-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "e2ba058c8dbb20ecdd58f5f98059662184c9a69cddc97a9803a9008504a7c89f"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.2/radio2text-0.1.2-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "eb17feb0665a45e6b06cd9cd118b8ad8cce500ea0c8441ec3be8e1c351ef4979"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.3/radio2text-0.1.3-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "38d710199567104c01e9a891f82c2fe1d7ca6633d84b9139a9a7dc8be76e67ec"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.2/radio2text-0.1.2-universal-apple-darwin.tar.gz",
-      "sha256": "8eb67e3ae7ea6cae1fa74ad954a57e00622e81b29d6510dcc6abfcc3a2bc0a1d"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.3/radio2text-0.1.3-universal-apple-darwin.tar.gz",
+      "sha256": "5a571ce8f37eb9e7c7724cee6d78553a1574e81a9a05b32ae1a2d63fc11b65df"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.2/radio2text-0.1.2-x86_64-pc-windows-msvc.zip",
-      "sha256": "07dd2c02db6c0a4c8babf38893d72d85bed6d05d043e6e7a551886be4e6e06ce"
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.3/radio2text-0.1.3-x86_64-pc-windows-msvc.zip",
+      "sha256": "9eaab5ccacad412418e0e27b54ba9d1ab7eb391b194f9dd9f61642e782ac8304"
     }
   }
 }
