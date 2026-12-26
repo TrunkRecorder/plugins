@@ -59,7 +59,8 @@ def known_topic(t):
     if t.startswith("product."):
         return PRODUCT_KIND_RE.fullmatch(t[8:]) is not None
     return t in TOPICS
-FORMATS = {"m4a", "wav"}
+# "frames" is a digital call's vocoder frames (plugin SDK 0.26.0).
+FORMATS = {"m4a", "wav", "frames"}
 
 # An entry's fields, in the order they're written. homepage is optional.
 FIELDS = ["id", "name", "description", "repository", "homepage", "license", "tier", "version", "api", "tag", "commit", "assets"]

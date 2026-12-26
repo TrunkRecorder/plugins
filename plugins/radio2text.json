@@ -1,0 +1,31 @@
+{
+  "id": "radio2text",
+  "name": "radio2text",
+  "description": "Sends a varied sample of your calls to radio2text, an open speech-to-text dataset for public safety radio.",
+  "repository": "https://github.com/TrunkRecorder/trunk-plugin-radio2text",
+  "homepage": "https://radio2text.com",
+  "license": "MIT",
+  "tier": "official",
+  "version": "0.1.0",
+  "api": 2,
+  "tag": "v0.1.0",
+  "commit": "bd648ee321900a627d80383d240081cfc261822d",
+  "assets": {
+    "x86_64-unknown-linux-gnu": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.0/radio2text-0.1.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "4e63cfea5d8c3d9ab7953d2246bd8d34f0289f7ca514e546e2e60cc0c11d76f6"
+    },
+    "aarch64-unknown-linux-gnu": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.0/radio2text-0.1.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "470d3969ef34568cd5e8812e5669f978c0b50a9a7c383f330395cffb4be59a84"
+    },
+    "universal-apple-darwin": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.0/radio2text-0.1.0-universal-apple-darwin.tar.gz",
+      "sha256": "da33043c15492cbbf5a68b0da122cfe69cd3591dc5fabf0e2a99719f588bb2f7"
+    },
+    "x86_64-pc-windows-msvc": {
+      "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.0/radio2text-0.1.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "c76e8297a0a3e8290af1f2049d9264732951e92e8f6490b82c9ca8822e6c6aa3"
+    }
+  }
+}
