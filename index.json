@@ -395,32 +395,32 @@
     },
     {
       "id": "radio2text",
-      "name": "radio2text",
-      "description": "Sends a varied sample of your calls to radio2text, an open speech-to-text dataset for public safety radio.",
+      "name": "Radio2Text",
+      "description": "Sends a varied sample of your calls to Radio2Text, an open speech-to-text dataset for public safety radio.",
       "repository": "https://github.com/TrunkRecorder/trunk-plugin-radio2text",
       "homepage": "https://radio2text.com",
       "license": "MIT",
       "tier": "official",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "api": 2,
-      "tag": "v0.1.1",
-      "commit": "6070110f753b2683c26dfd86e1b041343d1c5ba6",
+      "tag": "v0.1.2",
+      "commit": "c45695a5504c38eb3957d00cfab0ded41d7df590",
       "assets": {
         "x86_64-unknown-linux-gnu": {
-          "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.1/radio2text-0.1.1-x86_64-unknown-linux-gnu.tar.gz",
-          "sha256": "0ef91c1c847f377b57a074aa9509731dde32dd58a201954bc38843a49afaf7bc"
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.2/radio2text-0.1.2-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "4683f47fe1228a4a03c21afb3cfdb5a02fa81e296452452cd5f5de439910b5c3"
         },
         "aarch64-unknown-linux-gnu": {
-          "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.1/radio2text-0.1.1-aarch64-unknown-linux-gnu.tar.gz",
-          "sha256": "3e57f7cd56f2401dcac3eb30751e0f429f9e3d9ee19816eb74c2460cb8aab248"
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.2/radio2text-0.1.2-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "eb17feb0665a45e6b06cd9cd118b8ad8cce500ea0c8441ec3be8e1c351ef4979"
         },
         "universal-apple-darwin": {
-          "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.1/radio2text-0.1.1-universal-apple-darwin.tar.gz",
-          "sha256": "fe6eb63f04d4d52bdc9ca450e9293a1ecd49a13545218bd0e0b4d39c8f00009c"
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.2/radio2text-0.1.2-universal-apple-darwin.tar.gz",
+          "sha256": "8eb67e3ae7ea6cae1fa74ad954a57e00622e81b29d6510dcc6abfcc3a2bc0a1d"
         },
         "x86_64-pc-windows-msvc": {
-          "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.1/radio2text-0.1.1-x86_64-pc-windows-msvc.zip",
-          "sha256": "364db27d1e84ebedd7d273cbfdd820d4259881d5fb74608317050d7727b5b238"
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-radio2text/releases/download/v0.1.2/radio2text-0.1.2-x86_64-pc-windows-msvc.zip",
+          "sha256": "07dd2c02db6c0a4c8babf38893d72d85bed6d05d043e6e7a551886be4e6e06ce"
         }
       }
     },
