@@ -39,26 +39,26 @@
       "homepage": "https://www.broadcastify.com/calls/",
       "license": "GPL-3.0-or-later",
       "tier": "official",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "api": 2,
-      "tag": "v0.4.0",
-      "commit": "19d73dbf1a5def759504329150d8e0ea46918e4c",
+      "tag": "v0.4.1",
+      "commit": "bb66bd20bc82eec1b0b64b93a7ec40994e2c60cd",
       "assets": {
         "x86_64-unknown-linux-gnu": {
-          "url": "https://github.com/TrunkRecorder/trunk-plugin-broadcastify/releases/download/v0.4.0/broadcastify-0.4.0-x86_64-unknown-linux-gnu.tar.gz",
-          "sha256": "f27c503e2b3fed479f9e45be938a58ea569cd1ec6681c5c2be79745f14b801a6"
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-broadcastify/releases/download/v0.4.1/broadcastify-0.4.1-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "498a21644f04b85f8d6cc466422fd0f75c3ad0b502cc7af30837a72baf98c1e5"
         },
         "aarch64-unknown-linux-gnu": {
-          "url": "https://github.com/TrunkRecorder/trunk-plugin-broadcastify/releases/download/v0.4.0/broadcastify-0.4.0-aarch64-unknown-linux-gnu.tar.gz",
-          "sha256": "35ece9a95a7b7f4cdebd2cc1b1531bd30099f202a76f87d593be7d5e24218905"
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-broadcastify/releases/download/v0.4.1/broadcastify-0.4.1-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "b9900dbaccd8de1f142179a214136ef5d0ec6f5f416464c5a6e93c6df88be8d3"
         },
         "universal-apple-darwin": {
-          "url": "https://github.com/TrunkRecorder/trunk-plugin-broadcastify/releases/download/v0.4.0/broadcastify-0.4.0-universal-apple-darwin.tar.gz",
-          "sha256": "6b77daa45317565e7797a73235c7bccd6a675dc361e72060129195461ecfd1ea"
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-broadcastify/releases/download/v0.4.1/broadcastify-0.4.1-universal-apple-darwin.tar.gz",
+          "sha256": "19992c79d13a26a7c94b88f1bee1cd372a79df83aedecc41c761afcf7979ae88"
         },
         "x86_64-pc-windows-msvc": {
-          "url": "https://github.com/TrunkRecorder/trunk-plugin-broadcastify/releases/download/v0.4.0/broadcastify-0.4.0-x86_64-pc-windows-msvc.zip",
-          "sha256": "72b89770aa74ad381ec3bdf912602f105290698cb1b58d056807d56125ec2624"
+          "url": "https://github.com/TrunkRecorder/trunk-plugin-broadcastify/releases/download/v0.4.1/broadcastify-0.4.1-x86_64-pc-windows-msvc.zip",
+          "sha256": "94282ce328cf1e545d3b154a7399aaaf311e7102a3b792efb125d5c3e0098121"
         }
       }
     },
