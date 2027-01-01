@@ -1,8 +1,9 @@
-<!-- Adding or updating a plugin? Run `./add-release <repo URL> <tag>`, then `./check plugins/<id>.json`, and commit both plugins/<id>.json and index.json. -->
+<!-- Adding a plugin? Run `./add-release <repo URL> <tag>`, then `./check plugins/<id>.json`, and commit plugins/<id>.json, index.json and approved.json.
+Updating one? You don't need a pull request: release it, and it's published by itself (README.md, Updates). -->
 
 **Plugin:** <!-- repository URL and the release's tag -->
 
-**New, or an update?** <!-- for an update: what changed -->
+**New, or an update?** <!-- for an update: what changed, and why it can't publish by itself -->
 
 ### For the reviewer
 

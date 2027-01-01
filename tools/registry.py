@@ -2,7 +2,7 @@
 """The registry's tools.
 
   registry.py add-release <repository URL> <tag> [--tier official|community]
-      Write plugins/<id>.json for a release, from its SHA256SUMS and manifest.
+      Write plugins/<id>.json (and, for a new one, its approval) for a release, from its SHA256SUMS and manifest.
   registry.py check [plugins/<id>.json ...] [--quick] [--changed-since <ref>]
       Check entries (all of them by default). --quick skips the network.
   registry.py build-index
@@ -26,6 +26,9 @@ import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import approved  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 PLUGINS = ROOT / "plugins"
@@ -77,6 +80,17 @@ class Problem(Exception):
     pass
 
 
+class Unreachable(Problem):
+    """Says nothing of what was asked for: try again later."""
+
+
+def http_problem(what, e):
+    """A Problem for a request that failed."""
+    if isinstance(e, urllib.error.HTTPError):
+        return (Unreachable if e.code in (403, 429) or e.code >= 500 else Problem)(f"{what}: {e.code} {e.reason}")
+    return Unreachable(f"{what}: {e}")
+
+
 # ─── GitHub ──────────────────────────────────────────────────────────────
 
 def github(path):
@@ -89,8 +103,8 @@ def github(path):
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return json.load(r)
-    except urllib.error.HTTPError as e:
-        raise Problem(f"GitHub API {path}: {e.code} {e.reason}") from None
+    except OSError as e:
+        raise http_problem(f"GitHub API {path}", e) from None
 
 
 def download(url):
@@ -98,8 +112,8 @@ def download(url):
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             return r.read()
-    except urllib.error.HTTPError as e:
-        raise Problem(f"{url}: {e.code} {e.reason}") from None
+    except OSError as e:
+        raise http_problem(url, e) from None
 
 
 def parse_repository(url):
@@ -147,6 +161,10 @@ def load(path):
 def dump(entry):
     ordered = {k: entry[k] for k in FIELDS if k in entry}
     return json.dumps(ordered, indent=2, ensure_ascii=False) + "\n"
+
+
+def entry_path(id):
+    return PLUGINS / f"{id}.json"
 
 
 def entries():
@@ -320,7 +338,8 @@ def attestation(path, entry):
 
 # ─── Commands ────────────────────────────────────────────────────────────
 
-def add_release(repository, tag, tier=None):
+def release_entry(repository, tag, tier=None):
+    """The entry for a release, from its files. Runs none of them."""
     owner, repo = parse_repository(repository)
     repository = f"https://github.com/{owner}/{repo}"
     rel = github(f"/repos/{owner}/{repo}/releases/tags/{tag}")
@@ -340,7 +359,7 @@ def add_release(repository, tag, tier=None):
     id, version = m.get("id", ""), m.get("version", "")
     if tag != f"v{version}":
         raise Problem(f"the tag is {tag}, but the manifest's version is {version}")
-    path = PLUGINS / f"{id}.json"
+    path = entry_path(id)
     old = load(path) if path.exists() else {}
     if old and parse_repository(old["repository"]) != (owner, repo):
         raise Problem(f"plugins/{id}.json is {old['repository']}'s: the id {id!r} is taken")
@@ -366,8 +385,17 @@ def add_release(repository, tag, tier=None):
     problems = validate(entry, id)
     if problems:
         raise Problem(f"{repository} {tag}:\n  " + "\n  ".join(problems))
+    return entry
+
+
+def add_release(repository, tag, tier=None):
+    entry = release_entry(repository, tag, tier)
+    id, version = entry["id"], entry["version"]
+    path = entry_path(id)
+    old = load(path) if path.exists() else {}
     PLUGINS.mkdir(exist_ok=True)
     path.write_text(dump(entry))
+    approved.add(id, github("/repos/{}/{}".format(*parse_repository(entry["repository"]))))
     build_index()
     was = f" (was {old['version']})" if old else ""
     print(f"plugins/{id}.json: {entry['name']} {version}{was}, {len(entry['assets'])} platforms, {entry['tier']}")
@@ -391,12 +419,16 @@ def check_entry(path, quick):
         return problems
     owner, repo = parse_repository(entry["repository"])
     try:
+        moved = approved.moved(approved.load()[entry["id"]], github(f"/repos/{owner}/{repo}"))
+        if moved:
+            problems.append(moved)
         now = tag_commit(owner, repo, entry["tag"])
         if now != entry["commit"]:
             problems.append(f"tag {entry['tag']} now points at {now[:7]}, not {entry['commit'][:7]}: it was moved")
-    except Problem as e:
+    except (Problem, KeyError) as e:
         problems.append(str(e))
     host = host_target()
+    runs = None
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
         for target, a in entry["assets"].items():
@@ -409,11 +441,17 @@ def check_entry(path, quick):
                 f.write_bytes(data)
                 attestation(f, entry)
                 if target == host:
-                    d = tmp / target
-                    d.mkdir()
-                    problems += check_manifest(describe(f, entry["id"], d), entry)
+                    runs = f
             except Problem as e:
                 problems.append(f"{target}: {e}")
+        # Last, and only if the rest is right: it runs the plugin, and nothing after it can be trusted.
+        if runs and not problems:
+            try:
+                d = tmp / "describe"
+                d.mkdir()
+                problems += check_manifest(describe(runs, entry["id"], d), entry)
+            except Problem as e:
+                problems.append(f"{host}: {e}")
     if host not in entry["assets"]:
         print(f"  ({entry['id']}: no {host} build to run --describe on here)")
     return problems
@@ -434,6 +472,9 @@ def check(paths, quick):
             failed = True
     if INDEX.exists() and INDEX.read_text() != build_index(write=False):
         print("index.json is out of date: run tools/registry.py build-index")
+        failed = True
+    for p in approved.problems(e["id"] for e in entries()):
+        print(p)
         failed = True
     for path in paths:
         name = Path(path).relative_to(ROOT) if Path(path).is_absolute() else path
