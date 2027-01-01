@@ -5,26 +5,22 @@
   "repository": "https://github.com/cofire719/trunk-plugin-discord-voice",
   "license": "MIT",
   "tier": "community",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "api": 1,
-  "tag": "v0.2.2",
-  "commit": "025497f0d8bc2d165211d4139e05e92d0284fc2a",
+  "tag": "v0.3.0",
+  "commit": "7d505e7eaafce94a4c4fc680019832a8fbe8c25e",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.2.2/discord-voice-0.2.2-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "6e50cc15b86404cf832706746fc959b53ed0e8964e295b008b672a53153ed5bc"
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.3.0/discord-voice-0.3.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "a88e2c608a3cc46c7041b0f3dfc915238f252abb1ddd9881a4a81dc416386a2b"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.2.2/discord-voice-0.2.2-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "e484ee2a2b5e81514c562bb75b5b70e0f53c38f721e706f6e921962d241e0d46"
-    },
-    "universal-apple-darwin": {
-      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.2.2/discord-voice-0.2.2-universal-apple-darwin.tar.gz",
-      "sha256": "ac9f729d4d313fc63c33652e13da77d79ec40b879ced058aa69f2ec3e86c49c1"
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.3.0/discord-voice-0.3.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "8f4b43cc7bbe783841b6fb2261a8a462ad08ec1e3c151a1731e7a5960ee1286e"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.2.2/discord-voice-0.2.2-x86_64-pc-windows-msvc.zip",
-      "sha256": "c05aa8ef605a00f6626af22190f7e556c887a67bf358837abe0ab13610f32614"
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.3.0/discord-voice-0.3.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "83fdc2ac9e2b6cca87028a2203182cf1286e4d03b6529e79e713659efae6290e"
     }
   }
 }
