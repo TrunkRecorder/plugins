@@ -1,0 +1,98 @@
+{
+  "acars": {
+    "repository_id": 1475625219,
+    "owner_id": 139190516
+  },
+  "broadcastify": {
+    "repository_id": 1399918723,
+    "owner_id": 139190516
+  },
+  "client-transcripts": {
+    "repository_id": 1502522343,
+    "owner_id": 40928791
+  },
+  "decode-rate-notifications": {
+    "repository_id": 1467387598,
+    "owner_id": 11593795
+  },
+  "discord-voice": {
+    "repository_id": 1506331926,
+    "owner_id": 368655765
+  },
+  "iarliveaudio": {
+    "repository_id": 1479854306,
+    "owner_id": 363634296
+  },
+  "icecast-endpoint": {
+    "repository_id": 1432355571,
+    "owner_id": 7971106
+  },
+  "mcp": {
+    "repository_id": 1457044145,
+    "owner_id": 12173192
+  },
+  "mqtt": {
+    "repository_id": 1402239147,
+    "owner_id": 139190516
+  },
+  "notify": {
+    "repository_id": 1431072398,
+    "owner_id": 139190516
+  },
+  "openmhz": {
+    "repository_id": 1399913912,
+    "owner_id": 139190516
+  },
+  "pager": {
+    "repository_id": 1475698467,
+    "owner_id": 139190516
+  },
+  "prometheus": {
+    "repository_id": 1499994941,
+    "owner_id": 368655765
+  },
+  "radio2text": {
+    "repository_id": 1511868076,
+    "owner_id": 139190516
+  },
+  "rdioscanner": {
+    "repository_id": 1399921041,
+    "owner_id": 139190516
+  },
+  "retention": {
+    "repository_id": 1422870608,
+    "owner_id": 12173192
+  },
+  "simplestream": {
+    "repository_id": 1399922857,
+    "owner_id": 139190516
+  },
+  "transcribe": {
+    "repository_id": 1498495352,
+    "owner_id": 139190516
+  },
+  "transcript-alerts": {
+    "repository_id": 1505918091,
+    "owner_id": 368655765
+  },
+  "trunk-plugin-ais": {
+    "repository_id": 1481338045,
+    "owner_id": 27905388
+  },
+  "trunk-plugin-zello": {
+    "repository_id": 1445906322,
+    "owner_id": 27905388
+  },
+  "unit-script": {
+    "repository_id": 1450774126,
+    "owner_id": 49757515
+  },
+  "upload-script": {
+    "repository_id": 1399926820,
+    "owner_id": 139190516
+  },
+  "whisper": {
+    "repository_id": 1446319627,
+    "owner_id": 12173192
+  }
+}
