@@ -5,26 +5,26 @@
   "repository": "https://github.com/cofire719/trunk-plugin-discord-voice",
   "license": "MIT",
   "tier": "community",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "api": 1,
-  "tag": "v0.5.1",
-  "commit": "242c4f9c223b091ab5ccda43207d6257a432c48d",
+  "tag": "v0.6.0",
+  "commit": "0c88bc4b15ab34a7e9269f967a60c83d55a662bd",
   "assets": {
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.5.1/discord-voice-0.5.1-x86_64-unknown-linux-gnu.tar.gz",
-      "sha256": "d6f88a4af32dae3702eeae99e688340ee02051dd931adec7d409f3e32e677edf"
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.6.0/discord-voice-0.6.0-x86_64-unknown-linux-gnu.tar.gz",
+      "sha256": "b4bdf233ce7d8046a97630b13b4a0f4b4f1ecef36f410938e3290c5992ed9e02"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.5.1/discord-voice-0.5.1-aarch64-unknown-linux-gnu.tar.gz",
-      "sha256": "efb09a787ca48e9ffb0feccde4f0336d6e618977919ab6b503db3ac8b7c5a10e"
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.6.0/discord-voice-0.6.0-aarch64-unknown-linux-gnu.tar.gz",
+      "sha256": "9fca8a2e08bf402aa8cab4576e07e04501bc72c84861b836e22081fae7b4900c"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.5.1/discord-voice-0.5.1-universal-apple-darwin.tar.gz",
-      "sha256": "86bf1d0f42fec1fa47f61bec4230181bdc8f2c26bd467b6d22e0b1f3a3641ba2"
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.6.0/discord-voice-0.6.0-universal-apple-darwin.tar.gz",
+      "sha256": "e51f8f3bb1a8ed90458fc7eb51e7815206665bce27bb47a370b9e7d8c1db80c0"
     },
     "x86_64-pc-windows-msvc": {
-      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.5.1/discord-voice-0.5.1-x86_64-pc-windows-msvc.zip",
-      "sha256": "f57494e2c2307620c40605312a77d6ea9b5bb620b6901f3bd9ffcdfab37ee6c2"
+      "url": "https://github.com/cofire719/trunk-plugin-discord-voice/releases/download/v0.6.0/discord-voice-0.6.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "1a1f6547a2f529973fede52a3682aad4241e3fd5b93f5faba8f2e753cbbdfece"
     }
   }
 }
